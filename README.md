@@ -13,6 +13,9 @@ A fully verified, zero-axiom, zero-`sorry` Lean 4 (`v4.37.0-rc1`) and Mathlib4 f
   3. `stokes_integration_by_parts` — 4D integration by parts for compactly supported $C^1$ test 1-forms `δA`.
   4. `fundamental_lemma_var` — du Bois-Reymond lemma for continuous 3-forms on `ℝ⁴`.
 - **Main theorem**: `photon_soul_conservation`, deriving `d (hodgeStar (fieldStrength A) - P_s) = 0` from stationarity `IsStationary P_s A`.
+  see the PDF
+  A Fully Mechanized Proof of the Photon Soul Framework:
+Variational Calculus and Gauge-Dynamical Bounds
 
 ## Verification Audit
 
